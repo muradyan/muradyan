@@ -393,7 +393,8 @@
 <rect x="667" y="184" width="10" height="10" rx="2" class="l3"><title>2026-12-01: 225 min</title></rect>
 <rect x="667" y="196" width="10" height="10" rx="2" class="l4"><title>2026-12-02: 335 min</title></rect>
 <rect x="667" y="208" width="10" height="10" rx="2" class="l3"><title>2026-12-03: 280 min</title></rect>
-<rect x="667" y="220" width="10" height="10" rx="2" class="l2"><title>2026-12-04: 90 min</title></rect>
+<rect x="667" y="220" width="10" height="10" rx="2" class="l3"><title>2026-12-04: 215 min</title></rect>
+<rect x="667" y="232" width="10" height="10" rx="2" class="l0"><title>2026-12-05</title></rect>
 <text x="43" y="260" font-size="11" class="m">215 active days in the last 12 months</text>
 <text x="577" y="260" font-size="11" text-anchor="end" class="m">Less</text>
 <rect x="583" y="251" width="10" height="10" rx="2" class="l0"/>
@@ -404,11 +405,11 @@
 <text x="647" y="260" font-size="11" class="m">More</text>
 <clipPath id="lang"><rect x="24" y="288" width="672" height="8" rx="4"/></clipPath>
 <g clip-path="url(#lang)">
-<rect x="24.0" y="288" width="214.9" height="8" fill="#3572A5"/>
-<rect x="238.4" y="288" width="124.1" height="8" fill="#f1e05a"/>
-<rect x="362.0" y="288" width="117.4" height="8" fill="#3178c6"/>
-<rect x="478.9" y="288" width="91.2" height="8" fill="#dea584"/>
-<rect x="569.7" y="288" width="69.7" height="8" fill="#e34c26"/>
+<rect x="24.0" y="288" width="215.5" height="8" fill="#3572A5"/>
+<rect x="239.0" y="288" width="123.5" height="8" fill="#f1e05a"/>
+<rect x="362.0" y="288" width="116.8" height="8" fill="#3178c6"/>
+<rect x="478.3" y="288" width="90.5" height="8" fill="#dea584"/>
+<rect x="568.3" y="288" width="71.1" height="8" fill="#e34c26"/>
 <rect x="638.9" y="288" width="57.6" height="8" fill="#8b949e"/>
 </g>
 <circle cx="28.0" cy="313" r="4" fill="#3572A5"/>
@@ -418,7 +419,7 @@
 <circle cx="262.8" cy="313" r="4" fill="#3178c6"/>
 <text x="271.8" y="317" font-size="12" class="t">TypeScript 17%</text>
 <circle cx="394.6" cy="313" r="4" fill="#dea584"/>
-<text x="403.6" y="317" font-size="12" class="t">Rust 14%</text>
+<text x="403.6" y="317" font-size="12" class="t">Rust 13%</text>
 <circle cx="483.2" cy="313" r="4" fill="#e34c26"/>
 <text x="492.2" y="317" font-size="12" class="t">HTML 10%</text>
 <circle cx="571.8" cy="313" r="4" fill="#8b949e"/>
