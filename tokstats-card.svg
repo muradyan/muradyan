@@ -6,7 +6,7 @@
 <text x="696" y="40" font-size="12" text-anchor="end" class="m">Feb 2026 – Dec 2026</text>
 <text x="24" y="94" font-size="30" class="t b">726</text>
 <text x="24" y="116" font-size="12" class="m">merged PRs, verified</text>
-<text x="192" y="94" font-size="30" class="t b">231</text>
+<text x="192" y="94" font-size="30" class="t b">232</text>
 <text x="192" y="116" font-size="12" class="m">active days</text>
 <text x="360" y="94" font-size="30" class="t b">73 days</text>
 <text x="360" y="116" font-size="12" class="m">longest streak</text>
@@ -391,8 +391,10 @@
 <rect x="667" y="160" width="10" height="10" rx="2" class="l0"><title>2026-12-20</title></rect>
 <rect x="667" y="172" width="10" height="10" rx="2" class="l0"><title>2026-12-21</title></rect>
 <rect x="667" y="184" width="10" height="10" rx="2" class="l0"><title>2026-12-22</title></rect>
-<rect x="667" y="196" width="10" height="10" rx="2" class="l2"><title>2026-12-23: 35 min</title></rect>
-<text x="43" y="260" font-size="11" class="m">231 active days in the last 12 months</text>
+<rect x="667" y="196" width="10" height="10" rx="2" class="l2"><title>2026-12-23: 45 min</title></rect>
+<rect x="667" y="208" width="10" height="10" rx="2" class="l2"><title>2026-12-24: 45 min</title></rect>
+<rect x="667" y="220" width="10" height="10" rx="2" class="l0"><title>2026-12-25</title></rect>
+<text x="43" y="260" font-size="11" class="m">232 active days in the last 12 months</text>
 <text x="577" y="260" font-size="11" text-anchor="end" class="m">Less</text>
 <rect x="583" y="251" width="10" height="10" rx="2" class="l0"/>
 <rect x="595" y="251" width="10" height="10" rx="2" class="l1"/>
